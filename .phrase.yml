@@ -1,19 +1,13 @@
 phrase:
   project_id: 5039b1f7c99a6aab548106d3a1198bc3
-  file_format: xliff
+  file_format: json
   push:
     sources:
-    - file: ./locales/<locale_name>.xlf
-      params:
-        file_format: xliff_2
     - file: ./locales/<locale_name>.json
       params:
         file_format: simple_json
   pull:
     targets:
-    - file: ./locales/<locale_name>.xlf
-      params:
-        file_format: xliff_2
-    - file: ./locales/<locale_name>.json
+    - file: ./locales/phrase-translations/<locale_name>.json
       params:
         file_format: simple_json
