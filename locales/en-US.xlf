@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" xmlns:slr="urn:oasis:names:tc:xliff:sizerestriction:2.0" version="2.0" srcLang="en-US" trgLang="en-US">
+  <file original="global" id="global">
+    <slr:profiles generalProfile="xliff:codepoints"/>
+    <unit id="appname-button-text-ok">
+      <segment>
+        <source>OK</source>
+        <target>OK</target>
+      </segment>
+    </unit>
+    <unit id="appname-button-text-sign-in">
+      <segment>
+        <source>Sign in</source>
+        <target>Sign in</target>
+      </segment>
+    </unit>
+    <unit id="appname-title">
+      <segment>
+        <source>My Application</source>
+        <target>My Application</target>
+      </segment>
+    </unit>
+    <unit id="help-button-text-contact-us">
+      <segment>
+        <source>Contact us via email</source>
+        <target>Contact us via email</target>
+      </segment>
+    </unit>
+    <unit id="help-button-text-help">
+      <segment>
+        <source>Help</source>
+        <target>Help</target>
+      </segment>
+    </unit>
+  </file>
+</xliff>
