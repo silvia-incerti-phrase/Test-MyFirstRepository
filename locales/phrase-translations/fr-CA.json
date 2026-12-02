@@ -3,5 +3,14 @@
   "appname-button-text-sign-in": "Se connecter",
   "appname-title": "Ma demande",
   "help-button-text-contact-us": "Communiquez avec nous par courriel",
-  "help-button-text-help": "Aide"
+  "help-button-text-help": "Aide",
+  "newsletter.subscribe": "Abonnez-vous",
+  "newsletter.success": "Vous êtes abonné ! Vérifiez votre boîte de réception pour confirmer.",
+  "newsletter.title": "Restez au courant",
+  "reviews.rating_summary": "{rating} sur 5 étoiles ({count} avis)",
+  "reviews.title": "Avis clients",
+  "reviews.write": "Rédigez un avis",
+  "wishlist.add": "Ajouter à la liste de souhaits",
+  "wishlist.empty": "Ta liste de souhaits est vide. Gardez les objets que vous aimez pour plus tard.",
+  "wishlist.title": "Votre liste de souhaits"
 }
